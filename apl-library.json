@@ -1,0 +1,20 @@
+{
+  "name": "mermaid_cli",
+  "package": "mermaid_cli",
+  "version": "1.0.0",
+  "title": "مكتبة mermaid_cli — مكتبة mermaid_cli للغة APL للغة APL",
+  "description": "مكتبة mermaid_cli للغة APL. كلمات عربية للغة APL تلف حزمة mermaid_cli.",
+  "entry": "mermaid_cli_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mermaid_cli"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mermaid_cli"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mermaid_cli"
+}
