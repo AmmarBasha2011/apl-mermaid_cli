@@ -3,7 +3,7 @@
  "package": "mermaid_cli",
  "version": "1.0.0",
  "title": "مكتبة mermaid_cli للغة APL",
- "description": "مكتبة mermaid_cli للغة APL. كلمات عربية للغة APL تلف حزمة mermaid_cli.",
+ "description": "رسم مخططات Mermaid من سطر الأوامر بأسماء عربية: من النص ومن الملفات.",
  "entry": "mermaid_cli_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
